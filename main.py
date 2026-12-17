@@ -9,8 +9,8 @@ obviously the one at fault, to /output/entry.txt.
 import os
 
 LINE = (
-    "BUG: I pasted my password into the group chat, hit Send, "
-    "then sent it again in case anyone missed it the first time."
+    "BUG: I pasted my password into the 200-person group chat, "
+    "hit Send, then pinned it so nobody would miss it."
 )
 
 
